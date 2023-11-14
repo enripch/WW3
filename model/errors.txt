@@ -1,0 +1,14 @@
+/usr/bin/ld: ww3_gint.o: in function `w3exgi.0':
+/home/enrico/WORK/WW3/model/src/ww3_gint.F90:3562: undefined reference to `__w3iorsmd_MOD_w3iors'
+/usr/bin/ld: ww3_gint.o: in function `MAIN__':
+/home/enrico/WORK/WW3/model/src/ww3_gint.F90:916: undefined reference to `__w3iorsmd_MOD_w3iors'
+collect2: error: ld returned 1 exit status
+
+
+Processing ww3_gint
+---------------------
+ad3 : processing ww3_gint
+      Linking ww3_gint
+make: *** [makefile:527: /home/enrico/WORK/WW3/model/exe/ww3_gint] Error 1
+
+

@@ -1,0 +1,1 @@
+cmake .. -DSWITCH=NCEP_st2 -DCMAKE_INSTALL_PREFIX=install  -DCMAKE_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/ -DNetCDF_INCLUDE_DIRS=/home/enrico/local/netcdf-c/include/;/home/enrico/local/netcdf-fortran/include/
