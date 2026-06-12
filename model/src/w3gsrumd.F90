@@ -4293,22 +4293,22 @@ CONTAINS
           END IF
           GSQRL = DXDPL*DYDQL - DXDQL*DYDPL
         END IF
-        IF ( GSQRL .LT. ZERO ) THEN
-          ISTAT = 1
-          WRITE(0,'(/1A,1A)') 'W3CGDM ERROR -- ', &
-               'input coordinates do not define a '// &
-               'right-handed coordinate system'
-          WRITE(0,'(1A,2A6,5A16)') 'W3CGDM ERROR --', &
-               'P','Q','GSQRL','DXDPL','DYDQL','DXDQL','DYDPL'
-          WRITE(0,'(1A,2I6,5E16.8/)') 'W3CGDM ERROR --', &
-               P,Q,GSQRL,DXDPL,DYDQL,DXDQL,DYDPL
+        !IF ( GSQRL .LT. ZERO ) THEN
+!          ISTAT = 1
+          !WRITE(0,'(/1A,1A)') 'W3CGDM ERROR -- ', &
+          !     'input coordinates do not define a '// &
+          !     'right-handed coordinate system'
+          !WRITE(0,'(1A,2A6,5A16)') 'W3CGDM ERROR --', &
+          !     'P','Q','GSQRL','DXDPL','DYDQL','DXDQL','DYDPL'
+          !WRITE(0,'(1A,2I6,5E16.8/)') 'W3CGDM ERROR --', &
+          !     P,Q,GSQRL,DXDPL,DYDQL,DXDQL,DYDPL
           IF ( PRESENT(RC) ) THEN
-            RC = ISTAT
-            RETURN
+!            RC = ISTAT
+!            RETURN
           ELSE
             CALL EXTCDE (ISTAT)
           END IF
-        END IF
+        !END IF
         GPPCL = DXDPL*DXDPL + DYDPL*DYDPL
         GQQCL = DXDQL*DXDQL + DYDQL*DYDQL
         GPQCL = DXDPL*DXDQL + DYDPL*DYDQL

@@ -87,7 +87,7 @@
   fi
 
   # linking options
-  opt="-o $prog -g -O0 -fbacktrace -march=native"
+  opt="-o $prog -g -O3 -march=native"
 
   # oasis coupler archive
   if [ "$prog" = 'ww3_shel' ] || [ "$prog" = 'ww3_multi' ] || [ "$prog" = 'ww3_sbs1' ] ||  \
@@ -113,8 +113,8 @@
 
   # netcdf library dir
   if [ "$netcdf_compile" = 'yes' ] ; then
-    if [ "$mpi_mod" = 'no' ]; then comp="`$NETCDF_CONFIG --fc`"; fi
-    libs="$libs `$NETCDF_CONFIG --flibs` `$NETCDF_CONFIG --libs`"
+    if [ "$mpi_mod" = 'no' ]; then comp="`$NETCDF_CONFIG_F --fc`"; fi
+    libs="$libs `$NETCDF_CONFIG_F --flibs` `$NETCDF_CONFIG --libs`"
   fi
 
   # scotch library 

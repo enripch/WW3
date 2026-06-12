@@ -1,0 +1,23 @@
+Processing ww3_ounf
+---------------------
+ad3 : processing w3metamd 
+ad3 : processing w3nmlounfmd 
+mv: cannot stat ‘w3metamd.o’: No such file or directory
+mv: cannot stat ‘w3nmlounfmd.o’: No such file or directory
+ad3 : processing w3ounfmetamd 
+mv: cannot stat ‘w3ounfmetamd.o’: No such file or directory
+ad3 : processing ww3_ounf 
+mv: cannot stat ‘ww3_ounf.o’: No such file or directory
+      Linking ww3_ounf
+      *** file ww3_ounf.o not found ***
+      *** file w3nmlounfmd.o not found ***
+      *** file w3ounfmetamd.o not found ***
+      *** file w3metamd.o not found ***
+*** Missing object files ***
+make: *** [/home/p/pmyers/epochini/WW3/model/exe/ww3_ounf] Error 3
+
+ERROR: Error occured during WW3 ww3_ounf build
+
+compile option -c not found 
+-> netcdf libraries not correctly loaded: netcdf + netcdf-fortran and 
+$ export NETCDF_CONFIG=`which nc-config`

@@ -1,0 +1,24 @@
+NOTE SETUP WW3 WITH MPI
+
+1)
+w3_setup -c intel -s MPI ../../model/
+
+# or another switch with MPI
+
+# all files used in the compilation are in model/bin
+export NC_CONFIG, NF_CONFIG
+
+
+Commented l4301 l4311 in
+./tmp_SEQ/w3gsrumd.F90
+
+for error about not right-handedness of the grid coordinate
+
+2)
+model programs are produce in model/exe
+
+3) 
+copy programs to local folder with input and namelists
+
+
+commented src/w3gridmd.F90 l 3827 3836

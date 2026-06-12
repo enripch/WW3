@@ -1,0 +1,6 @@
+# On Niagara
+
+w3_setup ./model -c gnu -s enrico
+
+to compile with Hybrib MPI OpenMP add switches 
+OMPG OMPH

@@ -294,12 +294,14 @@ EOF
   netcdf_check_compile () {
 
   mode=$1 #must be ERROR or WARNING
-
+  #export 	NETCDF_CONFIG="/home/enrico/miniconda3/bin/nc-config"
   if [ -z "$NETCDF_CONFIG" ]
   then
     netcdf_compile_message
     echo "$mode: NETCDF_CONFIG not defined"; echo ' '
     return 1
+	else
+		echo "found $NETCDF_CONFIG"
   fi
   if [ ! -x "$NETCDF_CONFIG" ]
   then

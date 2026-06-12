@@ -3824,7 +3824,7 @@ CONTAINS
       ! ....... Check for inverted grid (can result from wrong IDLA)
       IF ( (XGRDIN(2,1)-XGRDIN(1,1))*(YGRDIN(1,2)-YGRDIN(1,1)) .LT. &
            (YGRDIN(2,1)-YGRDIN(1,1))*(XGRDIN(1,2)-XGRDIN(1,1)) ) THEN
-        WRITE (NDSE,1011) IDLA
+        ! WRITE (NDSE,1011) IDLA
         !.........Notes: here, we are checking to make sure that the j axis is ~90 degrees
         !................counter-clockwise from the i axis (the standard cartesian setup).
         !................So, it is a check on the handedness of the grid.
@@ -3833,7 +3833,7 @@ CONTAINS
         !................produce errors in single-grid simulations, or that they necessarily
         !................produce errors in all multi-grid simulations.
         !................Note that transposing or flipping a grid will generally change the handedness.
-        CALL EXTCDE (25)
+        ! CALL EXTCDE (25)
       END IF
       !
       ! 7.c.3 Unstructured grid

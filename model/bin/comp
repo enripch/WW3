@@ -68,7 +68,7 @@
   fi
 
   # compilation options
-  opt="-c -J$path_m -g -fno-second-underscore -ffree-line-length-none -fallow-argument-mismatch -O0 -Wall -fcheck=all -ffpe-trap=invalid,zero,overflow -frecursive -fbacktrace -march=native"
+  opt="-c -J$path_m -g -fno-second-underscore -ffree-line-length-none -fallow-argument-mismatch -mcmodel=large -O3 -march=native"
 
   # oasis coupler include dir
   if [ "$oasis_mod" = 'yes' ]
@@ -79,8 +79,8 @@
   # netcdf include dir
   if [ "$netcdf_compile" = 'yes' ]
   then
-    if [ "$mpi_mod" = 'no' ]; then comp="`$NETCDF_CONFIG --fc`"; fi
-    opt="$opt `$NETCDF_CONFIG --cflags`"
+    if [ "$mpi_mod" = 'no' ]; then comp="`$NETCDF_CONFIG_F --fc`"; fi
+    opt="$opt `$NETCDF_CONFIG_F --cflags`"
   fi
 
   # ftn include dir

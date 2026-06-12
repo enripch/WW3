@@ -42,6 +42,9 @@ The requirements for NetCDF are:
 * Define NETCDF_CONFIG env variable
 
 NETCDF_CONFIG = < path to NetCDF-4 nc-config utility >
+## !!!! Notice: 
+Need also netcdf-fortran and specific NETCDF_CONFIG_F to be added in place of NETCDF_CONFIG somewhere to comp & comp.tmpl, link & link.tmpl
+export NETCDF_CONFIG_F=`which nf-config`
 
 ## To use the PDLIB switch:
 

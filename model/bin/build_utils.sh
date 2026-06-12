@@ -954,7 +954,7 @@ create_file_list()
                data="$memcode w3gdatmd w3odatmd"
                prop=
             sourcet=
-                 IO=
+                 IO="w3iorsmd"
                 aux="constants w3servmd w3timemd w3gsrumd w3nmltrncmd" ;;
       ww3_grib)
                core=
